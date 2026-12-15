@@ -1,0 +1,29 @@
+{
+  "name": "relay-incident-desk",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "start": "node server/index.js",
+    "test": "node --test tests/*.test.js",
+    "seed": "node server/seed.js",
+    "test:ui": "playwright test tests/desk.spec.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "express": "^5.3.0",
+    "lucide-react": "^0.468.0",
+    "mongodb": "^6.22.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^6.4.6"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "prettier": "^3.10.3"
+  }
+}
